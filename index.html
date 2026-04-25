@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eu Te Amo</title>
+    <link rel="stylesheet" href="estilo.css">
+    
+    <style>
+        body{
+            background-color: red;
+        }
+
+        .painel{
+            margin: auto;
+            background-color: white;
+            width: 500px;
+            height: 500px;
+            border-radius: 20px;
+            text-align: center;
+            padding-top: 50px;
+            font-family: serif;
+        }
+        #sim{
+            height: 40px;
+            width: 60px;
+            background-color: black;
+            border: 2px solid white;
+            border-radius: 10px;
+            color: white;
+            margin-left: -80px;
+        }
+        #nao{
+            position: absolute;
+            height: 40px;
+            width: 60px;
+            background-color: black;
+            border: 2px solid white;
+            border-radius: 10px;
+            color: white;
+            margin-left: 10px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <div class="painel">
+        <h2>Feliz 1 ano e 11 meses, grande amor da minha vida!</h2>
+
+        <img src="https://media.tenor.com/F9Q3thp6tzUAAAAj/bubu-bubu-dudu.gif" alt="">
+
+        <h3>Aceita ficar comigo para o resto das nossas vidas?</h3>
+
+
+        <a href="https://youtu.be/Q0G-SThjW0c?si=KNHlCyfNhOipmJho"><button id="sim" onclick="parabens()"> Sim </button></a>
+        <button onmouseover="fuja()" id="nao"> Não </button>
+
+    </div>
+
+    <script>
+        function fuja(){
+            var botaoNao = document.getElementById("nao")
+
+            var larguraJanela = window.innerWidth;
+            var alturaJanela = window.innerHeight
+
+            var maxX = larguraJanela - botaoNao.offsetWidth
+            var maxY = alturaJanela - botaoNao.offsetHeight
+
+            var aleatorioX = Math.floor(Math.random() * maxX);
+            var aleatorioY = Math.floor(Math.random() * maxY);
+
+            botaoNao.style.left = aleatorioX + "px";
+            botaoNao.style.top = aleatorioY + "px";
+
+        }
+
+    </script>
+    
+</body>
+</html>
